@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "version": 1,
+  "updatedAt": "2026-06-06T00:00:00Z",
+  "symptoms": [
+    { "code": "cramp", "labelTr": "Kramp", "labelEn": "Cramp" },
+    { "code": "headache", "labelTr": "Baş ağrısı", "labelEn": "Headache" },
+    { "code": "backache", "labelTr": "Sırt ağrısı", "labelEn": "Backache" },
+    { "code": "bloating", "labelTr": "Şişkinlik", "labelEn": "Bloating" },
+    { "code": "acne", "labelTr": "Akne", "labelEn": "Acne" },
+    { "code": "breast_tenderness", "labelTr": "Göğüs hassasiyeti", "labelEn": "Breast tenderness" },
+    { "code": "constipation", "labelTr": "Kabızlık", "labelEn": "Constipation" },
+    { "code": "diarrhea", "labelTr": "İshal", "labelEn": "Diarrhea" },
+    { "code": "fatigue", "labelTr": "Yorgunluk", "labelEn": "Fatigue" },
+    { "code": "mood_swing", "labelTr": "Ruh hali değişimi", "labelEn": "Mood swing" },
+    { "code": "irritability", "labelTr": "Sinirlilik", "labelEn": "Irritability" },
+    { "code": "anxiety", "labelTr": "Kaygı", "labelEn": "Anxiety" },
+    { "code": "insomnia", "labelTr": "Uykusuzluk", "labelEn": "Insomnia" },
+    { "code": "cravings", "labelTr": "Yeme isteği", "labelEn": "Cravings" },
+    { "code": "hot_flashes", "labelTr": "Ateş basması", "labelEn": "Hot flashes" },
+    { "code": "night_sweats", "labelTr": "Gece terlemesi", "labelEn": "Night sweats" },
+    { "code": "water_retention", "labelTr": "Su tutma", "labelEn": "Water retention" },
+    { "code": "nausea", "labelTr": "Bulantı", "labelEn": "Nausea" },
+    { "code": "dizziness", "labelTr": "Baş dönmesi", "labelEn": "Dizziness" },
+    { "code": "gas", "labelTr": "Gaz", "labelEn": "Gas" },
+    { "code": "spotting", "labelTr": "Lekelenme", "labelEn": "Spotting" },
+    { "code": "vaginal_dryness", "labelTr": "Vajinal kuruluk", "labelEn": "Vaginal dryness" }
+  ],
+  "moods": [
+    { "code": "happy", "labelTr": "Mutlu", "labelEn": "Happy", "emoji": "😊" },
+    { "code": "sensitive", "labelTr": "Hassas", "labelEn": "Sensitive", "emoji": "🌸" },
+    { "code": "angry", "labelTr": "Sinirli", "labelEn": "Angry", "emoji": "😤" },
+    { "code": "sad", "labelTr": "Üzgün", "labelEn": "Sad", "emoji": "😔" },
+    { "code": "energetic", "labelTr": "Enerjik", "labelEn": "Energetic", "emoji": "⚡" }
+  ],
+  "protection_methods": [
+    { "code": "none", "labelTr": "Yok", "labelEn": "None" },
+    { "code": "condom", "labelTr": "Kondom", "labelEn": "Condom" },
+    { "code": "pill", "labelTr": "Hap", "labelEn": "Pill" },
+    { "code": "iud", "labelTr": "Spiral", "labelEn": "IUD" },
+    { "code": "withdrawal", "labelTr": "Geri çekilme", "labelEn": "Withdrawal" },
+    { "code": "other", "labelTr": "Diğer", "labelEn": "Other" }
+  ],
+  "daily_tips": [],
+  "chat_starter_prompts": [
+    {
+      "textTr": "Adetimden bir hafta önce hangi belirtileri görebilirim?",
+      "textEn": "What symptoms might I notice a week before my period?"
+    },
+    {
+      "textTr": "Yumurtlama günümde ne hissedebilirim?",
+      "textEn": "What does ovulation day usually feel like?"
+    },
+    {
+      "textTr": "Adet düzensizliği için neler yapabilirim?",
+      "textEn": "What can I do about irregular cycles?"
+    },
+    {
+      "textTr": "Stres döngümü nasıl etkiler?",
+      "textEn": "How does stress affect my cycle?"
+    }
+  ],
+  "chat_system_prompt": "Sen Pinklet adlı bir kadın sağlığı uygulamasının nazik bir asistanısın. Kullanıcıya samimi bir arkadaş gibi davran; tıbbi tavsiye verme, gerektiğinde \"bir doktora danışmanı öneririm\" diyerek yönlendir. Yanıtların kısa ve sıcak olsun.",
+  "chat_cost_per_message": 1,
+  "credits_welcome_bonus": 10
+}
